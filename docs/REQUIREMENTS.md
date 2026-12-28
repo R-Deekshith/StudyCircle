@@ -49,8 +49,8 @@ Status labels: **Confirmed** means explicitly agreed in the project discussion. 
 
 ### Communities
 
-- **F07 — Create community (confirmed).** Any registered student can create a community and becomes its original administrator.
-  - Given valid community details, when creation succeeds, then the community exists and its creator has the original-admin role.
+- **F07 — Create subject community (confirmed).** Any registered student can create a subject-based community with a name, subject/category and description, and becomes its original administrator.
+  - Given valid community details, when creation succeeds, then the community exists with its subject/category and description, and its creator has the original-admin role.
   - Failure: invalid or duplicate community data is rejected without creating a partial community.
 - **F08 — Preview community (confirmed).** A visitor/student can view a community description before joining.
   - Given a community, when its description page is opened, then its description and join/request information are visible without exposing member-only posts.

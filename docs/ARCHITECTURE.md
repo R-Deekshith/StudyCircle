@@ -41,7 +41,7 @@ The Firebase UID is the proposed stable identifier for the student profile. Post
 | Entity | Primary key | Foreign keys | Important constraints |
 |---|---|---|---|
 | users | firebase_uid (text) | — | email unique; email_verified; profile fields; timestamps |
-| communities | id (UUID) | creator_uid → users | name required; creator is original admin |
+| communities | id (UUID) | creator_uid → users | name, subject/category and description; creator is original admin |
 | community_memberships | id (UUID) | community_id, user_uid | unique community/user pair; role and membership status constrained |
 | community_invites | id (UUID) | community_id, invited_user_uid, invited_by_uid | invite status and expiry |
 | posts | id (UUID) | author_uid; optional community_id | scope is public or community; community_id required for community scope |
